@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Schellen / Glöckchen">
+<defs><clipPath id="c"><rect x="10" y="10" width="220" height="220" rx="20"/></clipPath></defs>
+<rect x="10" y="10" width="220" height="220" rx="20" fill="#F7EEDC"/>
+<g clip-path="url(#c)">
+<path d="M120 40 C106 70 96 90 88 112 M120 40 C134 70 146 94 156 118" fill="none" stroke="#D63B3B" stroke-width="10" stroke-linecap="round"/>
+<path d="M120 44 C96 18 70 30 108 48Z M120 44 C144 18 170 30 132 48Z" fill="#D63B3B" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="120" cy="44" r="9" fill="#A82828" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<g><circle cx="84" cy="154" r="44" fill="#F5C242" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M42 148 C68 140 100 140 126 148" fill="none" stroke="#2B2B2B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="84" cy="172" r="7" fill="#2B2B2B"/><path d="M84 172 V196" stroke="#2B2B2B" stroke-width="5"/><path d="M60 128 C66 120 74 116 82 116" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".7"/></g>
+<g><circle cx="158" cy="160" r="40" fill="#F5C242" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M120 156 C144 148 172 148 196 156" fill="none" stroke="#2B2B2B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="158" cy="176" r="6" fill="#2B2B2B"/><path d="M158 176 V198" stroke="#2B2B2B" stroke-width="5"/><path d="M138 136 C144 130 150 126 158 126" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".7"/></g>
+</g>
+</svg>

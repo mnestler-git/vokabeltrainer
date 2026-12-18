@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Rauchfang / Schornstein">
+<defs><clipPath id="c"><rect x="10" y="10" width="220" height="220" rx="20"/></clipPath></defs>
+<rect x="10" y="10" width="220" height="220" rx="20" fill="#F7EEDC"/>
+<g clip-path="url(#c)">
+<circle cx="150" cy="46" r="14" fill="#DADADA" stroke="#2B2B2B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="172" cy="30" r="10" fill="#DADADA" stroke="#2B2B2B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="130" cy="62" r="10" fill="#DADADA" stroke="#2B2B2B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M10 204 L230 150 V230 H10Z" fill="#7A4A3A" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="72" y="92" width="96" height="112" fill="#C0644A" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70 118 H170" stroke="#A82828" stroke-width="3"/><path d="M70 144 H170" stroke="#A82828" stroke-width="3"/><path d="M70 170 H170" stroke="#A82828" stroke-width="3"/><path d="M104 92 V118 M136 118 V144 M104 144 V170 M136 170 V196" stroke="#A82828" stroke-width="3"/>
+<path d="M62 92 C60 74 180 74 178 92 C172 100 164 94 158 102 C150 94 142 104 134 98 C126 104 116 96 108 102 C100 96 92 104 84 98 C76 104 68 98 62 92Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M10 204 L230 150 V164 L10 218Z" fill="#FFFFFF" opacity=".9"/>
+</g>
+</svg>

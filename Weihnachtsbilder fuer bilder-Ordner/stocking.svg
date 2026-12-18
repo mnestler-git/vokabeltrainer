@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Weihnachtsstrumpf">
+<defs><clipPath id="c"><rect x="10" y="10" width="220" height="220" rx="20"/></clipPath></defs>
+<rect x="10" y="10" width="220" height="220" rx="20" fill="#F7EEDC"/>
+<g clip-path="url(#c)">
+<path d="M92 66 H156 V128 L186 156 A30 30 0 0 1 144 198 L92 146Z" fill="#D63B3B" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M156 174 L170 160 L186 156 A30 30 0 0 1 172 188Z" fill="#3E9B4F" stroke="#2B2B2B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M92 112 C102 128 110 136 122 146 L104 164 L92 146Z" fill="#3E9B4F" stroke="#2B2B2B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100 92 H150 M100 104 H150" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+<rect x="82" y="38" width="84" height="32" rx="14" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166 54 C182 50 186 36 178 28" fill="none" stroke="#2B2B2B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>
