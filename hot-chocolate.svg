@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="heiße Schokolade">
+<defs><clipPath id="c"><rect x="10" y="10" width="220" height="220" rx="20"/></clipPath></defs>
+<rect x="10" y="10" width="220" height="220" rx="20" fill="#F7EEDC"/>
+<g clip-path="url(#c)">
+<path d="M100 60 C88 48 112 38 100 24 M130 60 C118 48 142 38 130 24" fill="none" stroke="#BDBDBD" stroke-width="6" stroke-linecap="round"/>
+<path d="M164 112 C204 108 204 168 160 162" fill="none" stroke="#2B2B2B" stroke-width="20" stroke-linecap="round"/><path d="M164 112 C204 108 204 168 160 162" fill="none" stroke="#D63B3B" stroke-width="11" stroke-linecap="round"/>
+<path d="M54 92 H170 L160 192 C158 204 150 208 140 208 H84 C74 208 66 204 64 192Z" fill="#D63B3B" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54 92 C50 70 76 60 90 72 C96 56 124 54 132 70 C144 58 172 66 170 92Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#7B4A2A"><circle cx="96" cy="80" r="3"/><circle cx="118" cy="74" r="3"/><circle cx="140" cy="82" r="3"/></g>
+<g fill="#FFFFFF"><circle cx="84" cy="128" r="6"/><circle cx="116" cy="146" r="6"/><circle cx="146" cy="124" r="6"/><circle cx="96" cy="176" r="6"/><circle cx="138" cy="174" r="6"/></g>
+</g>
+</svg>
