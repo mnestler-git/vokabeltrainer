@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Weihnachtsmann">
+<defs><clipPath id="c"><rect x="10" y="10" width="220" height="220" rx="20"/></clipPath></defs>
+<rect x="10" y="10" width="220" height="220" rx="20" fill="#F7EEDC"/>
+<g clip-path="url(#c)">
+<rect x="80" y="186" width="32" height="22" rx="8" fill="#2B2B2B"/><rect x="128" y="186" width="32" height="22" rx="8" fill="#2B2B2B"/>
+<path d="M76 112 H164 L172 192 H68Z" fill="#D63B3B" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="70" y="150" width="100" height="14" fill="#2B2B2B"/><rect x="110" y="146" width="20" height="22" rx="3" fill="none" stroke="#F5C242" stroke-width="5"/>
+<path d="M76 116 L52 160 M164 116 L188 160" stroke="#D63B3B" stroke-width="20" stroke-linecap="round"/><circle cx="52" cy="164" r="11" fill="#2B2B2B"/><circle cx="188" cy="164" r="11" fill="#2B2B2B"/>
+<circle cx="120" cy="80" r="28" fill="#F3C9A5" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90 84 C88 132 152 132 150 84 C140 100 100 100 90 84Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M92 66 C98 28 150 22 172 60" fill="#D63B3B" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="176" cy="64" r="10" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="86" y="58" width="68" height="16" rx="8" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="110" cy="84" r="3" fill="#2B2B2B"/><circle cx="130" cy="84" r="3" fill="#2B2B2B"/><circle cx="120" cy="94" r="6" fill="#E98B8B" stroke="#2B2B2B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M106 102 C112 98 118 100 120 104 C122 100 128 98 134 102" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

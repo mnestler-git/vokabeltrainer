@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Christbaum">
+<defs><clipPath id="c"><rect x="10" y="10" width="220" height="220" rx="20"/></clipPath></defs>
+<rect x="10" y="10" width="220" height="220" rx="20" fill="#F7EEDC"/>
+<g clip-path="url(#c)">
+<rect x="106" y="184" width="28" height="28" fill="#9A5B2E" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 60 L176 132 H150 L192 188 H48 L90 132 H64Z" fill="#3E9B4F" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 36 L160 96 H80Z" fill="#3E9B4F" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82 120 C110 134 140 126 160 112 M70 166 C110 180 150 170 178 156" fill="none" stroke="#F5C242" stroke-width="5" stroke-linecap="round"/>
+<g stroke="#2B2B2B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><circle cx="104" cy="94" r="7" fill="#D63B3B"/><circle cx="140" cy="148" r="8" fill="#4AA8DE"/><circle cx="96" cy="150" r="8" fill="#D63B3B"/><circle cx="160" cy="176" r="8" fill="#F5C242"/><circle cx="84" cy="178" r="7" fill="#F5C242"/><circle cx="132" cy="104" r="6" fill="#F5C242"/></g>
+<polygon points="120.0,12.0 125.3,24.7 139.0,25.8 128.6,34.8 131.8,48.2 120.0,41.0 108.2,48.2 111.4,34.8 101.0,25.8 114.7,24.7" fill="#F5C242" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

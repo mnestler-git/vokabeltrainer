@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Schlitten">
+<defs><clipPath id="c"><rect x="10" y="10" width="220" height="220" rx="20"/></clipPath></defs>
+<rect x="10" y="10" width="220" height="220" rx="20" fill="#F7EEDC"/>
+<g clip-path="url(#c)">
+<g fill="#F5C242" stroke="#2B2B2B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><polygon points="46.0,40.0 48.9,48.0 57.4,48.3 50.8,53.5 53.1,61.7 46.0,57.0 38.9,61.7 41.2,53.5 34.6,48.3 43.1,48.0"/><polygon points="78.0,26.0 80.1,31.2 85.6,31.5 81.3,35.1 82.7,40.5 78.0,37.5 73.3,40.5 74.7,35.1 70.4,31.5 75.9,31.2"/><polygon points="194.0,34.0 196.4,40.8 203.5,40.9 197.8,45.2 199.9,52.1 194.0,48.0 188.1,52.1 190.2,45.2 184.5,40.9 191.6,40.8"/></g>
+<path d="M30 196 H180 C204 196 210 178 200 168" fill="none" stroke="#2B2B2B" stroke-width="14" stroke-linecap="round"/>
+<path d="M30 196 H180 C204 196 210 178 200 168" fill="none" stroke="#F5C242" stroke-width="7" stroke-linecap="round"/>
+<path d="M70 168 V196 M150 168 V196" stroke="#2B2B2B" stroke-width="9"/><path d="M70 168 V194 M150 168 V194" stroke="#F5C242" stroke-width="4"/>
+<rect x="74" y="82" width="40" height="40" rx="4" fill="#3E9B4F" stroke="#2B2B2B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><rect x="108" y="96" width="34" height="30" rx="4" fill="#4AA8DE" stroke="#2B2B2B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M94 82 V122 M125 96 V126" stroke="#D63B3B" stroke-width="5"/>
+<path d="M40 106 C40 96 64 96 66 108 C70 136 120 142 196 124 C204 150 186 172 150 172 H64 C46 172 40 150 40 106Z" fill="#D63B3B" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58 148 C90 158 150 156 182 146" fill="none" stroke="#F5C242" stroke-width="5" stroke-linecap="round"/>
+</g>
+</svg>
