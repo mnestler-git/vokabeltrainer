@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Stern">
-<defs><clipPath id="c"><rect x="10" y="10" width="220" height="220" rx="20"/></clipPath></defs>
-<rect x="10" y="10" width="220" height="220" rx="20" fill="#F7EEDC"/>
-<g clip-path="url(#c)">
-<polygon points="120.0,38.0 141.2,94.9 201.8,97.4 154.2,135.1 170.5,193.6 120.0,160.0 69.5,193.6 85.8,135.1 38.2,97.4 98.8,94.9" fill="#F5C242" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<polygon points="120.0,76.0 131.8,107.8 165.7,109.2 139.0,130.2 148.2,162.8 120.0,144.0 91.8,162.8 101.0,130.2 74.3,109.2 108.2,107.8" fill="#FBDD7A"/>
-<path d="M40 52 V72 M30 62 H50 M196 176 V196 M186 186 H206 M190 44 V58 M183 51 H197" stroke="#D99A1E" stroke-width="5" stroke-linecap="round"/>
-</g>
-</svg>
